@@ -1,0 +1,14 @@
+:root {
+  --cor-fundo: #0b0d12;
+  --cor-fundo-alt: #14171f;
+  --cor-card: #181c26;
+  --cor-vermelho: #e63946;
+  --cor-vermelho-escuro: #b32734;
+  --cor-azul: #3b82f6;
+  --cor-azul-escuro: #1e40af;
+  --cor-texto: #f5f5f7;
+  --cor-suave: #9aa0ac;
+  --fonte-titulo: "Bebas Neue", sans-serif;
+  --fonte-corpo: "Inter", system-ui, Arial, sans-serif;
+  --raio: 10px;
+}

@@ -1,0 +1,41 @@
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: var(--cor-fundo-alt);
+  border-bottom: 1px solid var(--cor-card);
+}
+
+.cabecalho .logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  color: var(--cor-texto);
+}
+
+.cabecalho .navegacao {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.cabecalho .navegacao a {
+  color: var(--cor-suave);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.cabecalho .navegacao a:hover {
+  color: var(--cor-vermelho);
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+}

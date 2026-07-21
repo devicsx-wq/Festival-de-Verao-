@@ -1,0 +1,36 @@
+.btn {
+    font-family: var(--fonte-corpo);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn--primary {
+    background-color: var(--cor-vermelho);
+    color: #ffffff;
+}
+
+.btn--primary:hover {
+    background-color: var(--cor-vermelho-escuro);
+    transform: translateY(-2px);
+}
+
+.btn--secundario {
+    background: none;
+    border: 1px solid var(--cor-azul);
+    color: var(--cor-azul);
+}
+
+.btn--secundario:hover {
+    background-color: var(--cor-azul);
+    color: #ffffff;
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--cor-texto);
+    outline-offset: 3px;
+}

@@ -1,0 +1,73 @@
+.secao {
+    padding: 70px 0;
+}
+
+.secao-titulo {
+    font-family: var(--fonte-titulo);
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.secao-texto {
+    color: var(--cor-suave);
+    max-width: 60ch;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    background-color: var(--cor-fundo-alt);
+    border-radius: var(--raio);
+    padding: 32px;
+    max-width: 480px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    color: var(--cor-suave);
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    font-family: var(--fonte-corpo);
+    font-size: 15px;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    padding: 12px;
+    border: 1px solid #2a2f3a;
+    border-radius: var(--raio);
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--cor-azul);
+}
+
+.endereco-encontrado {
+    font-size: 13px;
+    color: var(--cor-suave);
+    margin-top: 6px;
+}
+
+.mensagem-agradecimento {
+    background-color: var(--cor-fundo-alt);
+    border: 1px solid var(--cor-vermelho);
+    border-radius: var(--raio);
+    padding: 28px;
+    max-width: 480px;
+}
+
+.mensagem-agradecimento h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 22px;
+    color: var(--cor-vermelho);
+    margin-bottom: 8px;
+}

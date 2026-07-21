@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Festival de Verão Rio 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="js/components/site-header.js" defer></script>
+    <script src="js/components/site-footer.js" defer></script>
+    <script src="js/components/artist-card.js" defer></script>
+    <script type="module" src="js/pages/index.js"></script>
+  </head>
+  <body>
+    <site-header></site-header>
+
+    <section class="hero">
+      <p class="hero-data">16, 17 e 18 de janeiro · Aterro do Flamengo</p>
+      <h1>FESTIVAL DE<br />VERÃO <span>RIO</span></h1>
+      <p class="slogan">
+        Três dias de música na orla do Aterro do Flamengo, reunindo os maiores
+        nomes da cena brasileira num só palco.
+      </p>
+      <button type="button" id="botao-cta" class="btn btn--primary">
+        Inscreva se
+      </button>
+    </section>
+
+    <div class="conteudo">
+      <section class="secao" id="lineup">
+        <h2 class="secao-titulo">Line-up</h2>
+        <p class="secao-texto">
+          Confira os artistas confirmados para as três noites de festival.
+        </p>
+
+        <div class="grade-lineup">
+          <artist-card
+            nome="BaianaSystem"
+            genero="Rock/MPB"
+            dia="Dia 1"
+            palco="Palco Mar"
+            foto="images/baianasystem.jpg"
+          ></artist-card>
+          <artist-card
+            nome="Zeca Pagodinho"
+            genero="Samba"
+            dia="Dia 1"
+            palco="Palco Pedra"
+            foto="images/zeca-pagodinho.jpg"
+          ></artist-card>
+          <artist-card
+            nome="Anitta"
+            genero="Funk/Eletrônico"
+            dia="Dia 2"
+            palco="Palco Mar"
+            foto="images/anitta.jpg"
+          ></artist-card>
+          <artist-card
+            nome="Ivete Sangalo"
+            genero="Axé/Pop"
+            dia="Dia 2"
+            palco="Palco Pedra"
+            foto="images/ivete-sangalo.jpg"
+          ></artist-card>
+          <artist-card
+            nome="Gustavo Lima"
+            genero="Sertanejo Universitário"
+            dia="Dia 3"
+            palco="Palco Mar"
+            foto="images/gustavo-lima.jpg"
+          ></artist-card>
+          <artist-card
+            nome="DJ Alok"
+            genero="Eletrônica"
+            dia="Dia 3"
+            palco="Palco Pedra"
+            foto="images/dj-alok.jpg"
+          ></artist-card>
+        </div>
+      </section>
+
+      <section class="secao" id="inscricao">
+        <h2 class="secao-titulo">Inscreva se</h2>
+        <p class="secao-texto">
+          Deixe seus dados abaixo e garanta prioridade na retirada dos
+          ingressos.
+        </p>
+
+        <form id="form-inscricao" class="formulario">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input
+              type="text"
+              id="nome"
+              placeholder="seu nome completo"
+              required
+            />
+          </div>
+
+          <div class="campo">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="seuemail@exemplo.com"
+              required
+            />
+          </div>
+
+          <div class="campo">
+            <label for="cep">CEP (opcional)</label>
+            <input
+              type="text"
+              id="cep"
+              placeholder="Ex: 22250-040"
+              maxlength="9"
+            />
+            <p id="endereco-encontrado" class="endereco-encontrado"></p>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              rows="3"
+              placeholder="Alguma duvida ou observação? (opcional)"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            Confirmar inscrição
+          </button>
+        </form>
+
+        <div id="agradecimento" class="mensagem-agradecimento" hidden>
+          <h3>Inscrição confirmada!</h3>
+          <p>
+            Nos vemos no Aterro do Flamengo. Em breve enviaremos mais novidades
+            para o seu email.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <site-footer></site-footer>
+  </body>
+</html>

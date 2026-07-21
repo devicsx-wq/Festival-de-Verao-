@@ -1,0 +1,34 @@
+.hero {
+    text-align: center;
+    padding: 90px 20px 70px;
+    background:
+        radial-gradient(circle at 50% 0%, var(--cor-fundo-alt), var(--cor-fundo) 65%);
+}
+
+.hero-data {
+    font-family: var(--fonte-corpo);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--cor-vermelho);
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(3rem, 9vw, 6rem);
+    letter-spacing: 2px;
+    line-height: 1;
+    color: var(--cor-texto);
+}
+
+.hero h1 span {
+    color: var(--cor-azul);
+}
+
+.hero .slogan {
+    font-size: 18px;
+    color: var(--cor-suave);
+    max-width: 48ch;
+    margin: 18px auto 32px;
+}

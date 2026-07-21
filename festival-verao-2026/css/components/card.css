@@ -1,0 +1,60 @@
+.cartao {
+  background-color: var(--cor-card);
+  border-radius: var(--raio);
+  border: 1px solid var(--cor-fundo-alt);
+  overflow: hidden;
+}
+
+.cartao__foto {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.cartao__foto--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    var(--cor-azul-escuro),
+    var(--cor-vermelho-escuro)
+  );
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulo);
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.cartao__corpo {
+  padding: 20px;
+}
+
+.cartao__nome {
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  letter-spacing: 0.5px;
+  margin: 10px 0 6px;
+}
+
+.cartao__palco {
+  font-size: 13px;
+  color: var(--cor-suave);
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--cor-azul-escuro);
+  color: #ffffff;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.tag--vermelha {
+  background-color: var(--cor-vermelho);
+}

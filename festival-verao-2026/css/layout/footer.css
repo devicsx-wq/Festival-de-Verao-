@@ -1,0 +1,8 @@
+.rodape {
+  padding: 2rem;
+  text-align: center;
+  color: var(--cor-suave);
+  background-color: var(--cor-fundo-alt);
+  border-top: 1px solid var(--cor-card);
+  margin-top: 3rem;
+}
